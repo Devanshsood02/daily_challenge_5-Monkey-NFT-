@@ -1,0 +1,461 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#main1 {
+
+    background-color: black;
+    /* Set the background color to black */
+    width: 100%;
+    /* Ensure it takes up the full width */
+    height: auto;
+}
+
+html,
+body {
+    min-height: 100%;
+    overflow-x: hidden;
+
+
+}
+
+header {
+    width: 100%;
+    height: 50%;
+    background-color: rgb(17, 17, 17);
+
+}
+
+.heading {
+    width: 100%;
+    position: relative;
+    color: white;
+    text-align: center;
+
+
+
+}
+
+.heading>h3 {
+    font-size: 50px;
+    font-weight: 600;
+    padding: 8px;
+
+}
+
+.heading>h2 {
+    font-size: 60px;
+    font-weight: 100;
+    padding: 8px;
+
+}
+
+
+.heading img {
+    position: absolute;
+    top: 120px;
+    /* push down below the nav */
+    left: 270px;
+    /* adjust as needed */
+    height: 180px;
+    transform: rotate(-25deg);
+    /* tilts the arrow diagonally */
+    z-index: 10;
+}
+
+.nav {
+    color: white;
+    width: 100%;
+    height: 80px;
+    background-color: transparent;
+    display: flex;
+    padding: 0 50px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#left-nav>#p1 {
+    font-size: 20px;
+}
+
+.center-nav a {
+    text-decoration: none;
+    color: white;
+}
+
+#discover {
+    color: rgb(202, 254, 63);
+    text-decoration: underline;
+
+}
+
+.center-nav {
+    display: flex;
+    border: 1px solid rgb(31, 31, 31);
+    background-color: rgb(31, 31, 31);
+    gap: 20px;
+    padding: 10px 30px;
+    font-size: 15px;
+    border-radius: 40px;
+}
+
+.right-nav {
+    display: flex;
+    gap: 20px;
+    cursor: pointer;
+    align-items: center;
+}
+
+.right-nav i {
+    font-size: 25px;
+}
+
+.right-nav button {
+    cursor: pointer;
+    padding: 10px 15px;
+    border-radius: 40px;
+    border: 1px solid#D5F803;
+    background-color: black;
+    color: white;
+}
+
+.right-nav>button:hover {
+    color: black;
+    background-color: #D5F803;
+}
+
+
+/* Positioning and coloring for mid section*/
+
+.mid {
+    display: flex;
+
+    margin-top: 50px;
+    justify-content: space-between;
+    margin-left: 100px;
+    margin-right: 100px;
+
+}
+
+.mid .left-mid {
+    height: 300px;
+    width: 200px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+
+
+.left-mid p {
+    font-size: 14px;
+    padding-top: 30px;
+    font-weight: 100;
+}
+
+.left-mid img {
+    border-radius: 50%;
+    background-color: rgb(31, 31, 31);
+    object-fit: cover;
+    height: 120px;
+    width: 120px;
+    box-shadow: -2px -2px 10px #D5F803;
+
+}
+
+
+
+.center-mid img {
+
+    height: 430px;
+    width: 430px;
+    object-fit: cover;
+}
+
+
+.right-mid {
+    height: 400px;
+    width: 150px;
+    padding: 10px 0;
+    display: flex;
+    color: white;
+    justify-content: center;
+
+    align-items: flex-start;
+}
+
+.right-mid h1,
+span {
+    text-align: center;
+}
+
+.right-mid h1 {
+    font-weight: 300;
+    font-size: 35px;
+    padding-top: 10px;
+}
+
+.right-mid span {
+
+    font-weight: 700;
+}
+
+.right-mid span {
+    color: #D5F803;
+}
+
+.p1 {
+    color: #D5F803;
+}
+
+.right-mid p {
+    border-bottom: 2px solid #D5F803;
+    text-align: center;
+    padding-bottom: 20px;
+    font-size: 14px;
+
+}
+
+.image img {
+    height: 90px;
+    width: 90px;
+
+    padding-top: 20px;
+
+
+}
+
+
+
+
+
+
+.main2 {
+    background-color: black;
+    /* Set the background color to black */
+    width: 100%;
+    /* Ensure it takes up the full width */
+    height: 100vh;
+}
+
+.upper {
+    height: 100px;
+    width: 100%;
+    background-color: black;
+    color: white;
+    justify-content: space-around;
+    display: flex;
+    margin-top: 0px;
+    align-items: center;
+
+}
+
+.upperleft h4,
+h3 {
+    padding: 15px;
+}
+
+.upperleft>h4 {
+    font-size: 14px;
+    color: #D5F803;
+}
+
+.upperleft>h3 {
+    font-size: 27px;
+    font-weight: 400;
+}
+
+
+.uppercenter {
+    width: 400px;
+
+}
+
+.uppercenter>p {
+    font-size: 15px;
+    font-weight: 100;
+}
+
+.upperright {
+    width: 150px;
+
+    display: flex;
+    gap: 5px;
+    font-size: 20px;
+
+
+}
+
+.upperright h1 {
+    border: 2px solid rgb(255, 255, 255);
+    padding: 5px 7px;
+    border-radius: 10px;
+}
+
+#a1 {
+    background-color: black;
+    color: white;
+}
+
+#a2 {
+    background-color: white;
+    color: black;
+}
+
+/* for cards*/
+
+.cards {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 150px;
+    width: 100%;
+    height: auto;
+    margin: 40px 10px;
+    position: relative;
+
+}
+
+.cardbox {
+    height: 300px;
+    width: 230px;
+
+    position: relative;
+    background-color: rgb(51, 51, 51);
+    color: white;
+
+
+
+}
+
+.top-right {
+    position: absolute;
+    top: 6%;
+    right: 28%;
+    font-size: 12px;
+
+}
+
+.btm-right {
+    position: absolute;
+    top: 12%;
+    right: 10%;
+    font-size: 15px;
+}
+
+.btm-left {
+    position: absolute;
+    bottom: 10%;
+    left: 4%;
+    font-size: 13px;
+}
+
+span>i {
+    padding: 5px;
+    color: goldenrod;
+}
+
+
+
+.images {
+
+    border-radius: 20px;
+    height: 250px;
+    width: 195px;
+    clip-path: polygon(33% 0, 0 0, 0 90%, 45% 90%, 45% 100%, 100% 100%, 100% 85%, 100% 13%, 58% 13%);
+    position: absolute;
+    top: 8%;
+    left: 8%;
+
+}
+
+
+.images img {
+    width: 100%;
+    /* Make the image take up the full width */
+    height: 100%;
+    /* Make the image take up the full height */
+    object-fit: cover;
+    /* Ensures the image covers the area of the container without stretching */
+}
+
+.images #m33 {
+    background-color: #7D00F2;
+}
+
+.images #m44 {
+    background-color: #d5f802;
+}
+
+.images #m55 {
+    background-color: rgb(247, 92, 33);
+}
+
+
+
+button {
+    padding: 10px 29px;
+    border-radius: 5px;
+    background: #444;
+    color: white;
+    border: none;
+}
+
+
+#btn1 {
+    box-shadow: 4px 4px 0px #9156f7ba;
+}
+
+#btn2 {
+    box-shadow: 4px 4px 0px #d7ec33e8;
+}
+
+#btn3 {
+    box-shadow: 4px 4px 0px #f76e38f2;
+}
+
+.btn {
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    gap: 270px;
+    margin-top: 0;
+    margin-bottom: 20px;
+
+
+}
+
+
+.diffClr {
+    background-color: #f96a01 !important;
+}
+
+.diffClr::before {
+    border-top: 9px solid #f96a01 !important;
+}
+
+.limitedEdition::before {
+    content: "";
+    width: 0;
+    height: 0;
+    border-top: 9px solid #d0fb02;
+    border-left: 15px solid transparent;
+    position: absolute;
+    left: 0;
+    bottom: -9px;
+}
+
+
+.limitedEdition {
+    background-color: #d0fb02 !important;
+    color: black !important;
+    border-radius: 0px !important;
+    position: absolute;
+    top: 55px !important;
+    left: -19px !important;
+    font-size: 12px;
+    padding: 5px !important;
+}
